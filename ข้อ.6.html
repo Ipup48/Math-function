@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันตรีโกณมิติ</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันหาค่า y บนวงกลมด้วย sine
+    function getCircleY(radians, radius) {
+      return Math.sin(radians) * radius;
+    } 
+
+    // ตัวอย่างใหม่
+    console.log(getCircleY(0.5, 5));
+    // expected output: 2.397127693021015
+
+    console.log(getCircleY(1, 5));
+    // expected output: 4.207354924039482
+
+    console.log(getCircleY(Math.PI / 2, 5));
+    // expected output: 5
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันเวียนเกิด</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันหาค่า factorial
+    function factorial(x) {
+      if (x < 0) return;
+      if (x === 0) return 1;
+      return x * factorial(x - 1);
+    }
+
+    console.log(factorial(4));
+    // 4*3*2*1 = 24
+  </script>
+</body>
+</html>

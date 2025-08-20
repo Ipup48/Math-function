@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันพหุนาม x² - 3x + 4</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันพหุนาม f(x) = x^2 - 3x + 4
+    let x = [-1, 0, 2, 3, 5];
+    let fx = [];
+
+    for(let i=0; i<x.length; i++){
+      fx[i] = Math.pow(x[i], 2) - 3*x[i] + 4; // y = x^2 - 3x + 4
+      console.log(fx[i]); // แสดงเฉพาะตัวเลข
+    }
+  </script>
+</body>
+</html>
